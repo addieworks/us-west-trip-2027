@@ -89,6 +89,9 @@ h2 { font-size: 24px; font-weight: 700; color: var(--fg); }
 .day .stay { font-size: 14px; color: var(--muted); }
 .day .stay b { color: var(--fg); font-weight: 700; }
 .day .warn { font-size: 14px; color: var(--fg); background: var(--surface); border-radius: 6px; padding: 8px 12px; }
+.day ul.pts { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: var(--body); }
+.hero-alt { font-size: 14px; color: var(--muted); margin: 4px 0 0; padding: 12px 16px 12px 32px; background: var(--surface); border-radius: 8px; display: flex; flex-direction: column; gap: 4px; }
+.hero-alt b { color: var(--fg); }
 .tags { display: flex; flex-wrap: wrap; gap: 4px; }
 .tag { font-size: 12px; font-weight: 700; padding: 4px 8px; border-radius: 6px; background: var(--surface); color: var(--body); }
 .tag.home { background: var(--success-tint); color: var(--success); }
@@ -164,17 +167,20 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 
-</head>
-<body>
 <header class="hero">
   <div class="wrap">
-    <p class="hero-eyebrow">2027. 2. 26(금) – 3. 9(화) · 엄마 · 큰고모 · 작은고모 · 지형</p>
-    <h1>넷이 가는<br>미서부 12일</h1>
-    <p class="hero-route">피닉스 작은집 → 라스베이거스 → 앤텔롭 · 그랜드캐년 → LA → 요세미티</p>
+    <p class="hero-eyebrow">2027. 2. 26(금) – 3. 8(월) · 엄마 · 큰고모 · 작은고모 · 지형</p>
+    <h1>넷이 가는<br>미서부 11일</h1>
+    <p class="hero-route">피닉스 작은집 → 그랜드캐년 · 앤텔롭 → LA → 요세미티</p>
     <div class="hero-chips">
-      <span class="hero-chip solid">그랜드캐년 · 요세미티 1박 2일 단독투어</span>
+      <span class="hero-chip solid">캐년은 승규 삼촌 밴으로 · LA + 요세미티 1박 2일 투어</span>
       <span class="hero-chip">아직 계획안 · 예약 전</span>
     </div>
+    <ul class="hero-alt">
+      <li><b>A안</b> 피닉스(그랜드캐년) → LA → 요세미티 · 10박 11일 · 1인 약 385만~465만 원 · 아래 일정</li>
+      <li><b>B안</b> 피닉스(그랜드캐년)만 · 7박 8일, 피닉스 in/out · 1인 약 250만~320만 원</li>
+      <li><b>C안</b> 피닉스(그랜드캐년) → 샌프란시스코 → 요세미티 · 10박 11일 · 샌프란시스코 호텔 비쌈</li>
+    </ul>
   </div>
 </header>
 
@@ -195,99 +201,151 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
   <div class="wrap">
     <h2>지난번 여행과 다른 점</h2>
     <div class="principles">
-      <div class="principle"><h3>캐년은 넉넉히</h3><p>그랜드캐년·앤텔롭·홀스슈밴드·브라이스·자이언까지 1박 2일에 다 봅니다. 숙소는 2인 1실 호텔이에요.</p></div>
-      <div class="principle"><h3>앤텔롭캐년은 꼭</h3><p>사다리 없는 평지 어퍼 앤텔롭으로, 햇빛 가장 좋은 정오 시간에 갑니다.</p></div>
-      <div class="principle"><h3>관광은 투어로</h3><p>그랜드캐년·요세미티는 우리 넷만 타는 1박 2일 단독투어. 힘드시면 차에서 쉬셔도 돼요. LA는 산타모니카와 그리피스 천문대만 가볍게.</p></div>
+      <div class="principle"><h3>캐년은 가족끼리</h3><p>승규 삼촌 밴으로 그랜드캐년·앤텔롭·홀스슈밴드 2박 3일. 하루 이동 4~5시간 이내.</p></div>
+      <div class="principle"><h3>앤텔롭캐년은 꼭</h3><p>사다리 없는 평지 어퍼 앤텔롭. 햇빛 가장 좋은 정오 시간대.</p></div>
+      <div class="principle"><h3>나머지는 가볍게</h3><p>피닉스 → LA 비행기 1시간 반. LA 시내·요세미티는 1박 2일 투어 하나로, 새벽 출발 없음.</p></div>
     </div>  </div>
 </section>
 
 <section class="block" id="days">
   <div class="wrap">
     <p class="label">날짜별 일정</p>
-    <h2>12일 한눈에 보기</h2>
+    <h2>11일 한눈에 보기</h2>
     <div class="days">
       <div class="day">
         <p class="day-date">2/26(금) · 출발</p>
         <h3>인천 → LA 환승 → 피닉스</h3>
-        <p>인천 저녁 7시 40분 출발(대한항공). 같은 날 LA 오후 1시 45분 도착, 입국심사 후 여유 있게 갈아타고 피닉스 밤 8시 19분 도착. 작은집 식구분들이 공항으로 마중.</p>
-        <div class="tags"><span class="tag">국제선</span><span class="tag">LA 환승 4시간</span></div>
-        <p class="stay">숙소 <b>작은집 (4박)</b></p>
+        <ul class="pts">
+          <li>KE011 인천 19:40 → LA 13:45 (같은 날)</li>
+          <li>LA 입국심사 후 환승, 4시간 여유</li>
+          <li>KE7207 LA 17:49 → 피닉스 20:19</li>
+          <li>작은집 식구 공항 마중</li>
+        </ul>
+        <div class="tags"><span class="tag">국제선</span><span class="tag">항공 조회 기준 · 구매 전</span></div>
+        <p class="stay">숙소 <b>작은집</b></p>
       </div>
       <div class="day home has-photo">
         <div class="day-body">
-          <p class="day-date">2/27(토) – 3/1(월)</p>
-          <h3>작은집에서 사흘</h3>
-          <p>작은아버지·작은집 식구들과 시간. 이 사이에 3/3 캐년 투어 날씨 예보를 확인합니다.</p>
+          <p class="day-date">2/27(토)</p>
+          <h3>작은집</h3>
+          <ul class="pts">
+            <li>작은아버지·작은집 식구와 시간</li>
+            <li>시차 적응, 휴식</li>
+          </ul>
           <div class="tags"><span class="tag home">작은집</span></div>
+          <p class="stay">숙소 <b>작은집</b></p>
         </div>
         <figure class="day-photo"><img src="d4-phoenix.jpg" alt="하늘에서 본 피닉스 시내" width="720" height="450" loading="lazy"><figcaption>피닉스</figcaption></figure>
       </div>
-      <div class="day has-photo">
-        <div class="day-body">
-          <p class="day-date">3/2(화)</p>
-          <h3>피닉스 → 후버댐 → 라스베이거스</h3>
-          <p>지형이 렌터카로 운전(약 5시간), 가는 길에 후버댐 구경. 라스베이거스에 렌터카 반납. 저녁엔 벨라지오 분수.</p>
-          <div class="tags"><span class="tag drive">렌터카 운전</span></div>
-          <p class="stay">숙소 <b>라스베이거스 스트립 호텔 (1박)</b></p>
-        </div>
-        <figure class="day-photo"><img src="d9-strip.jpg" alt="밤의 라스베이거스 스트립 거리" width="720" height="472" loading="lazy"><figcaption>라스베이거스 스트립</figcaption></figure>
+      <div class="day home">
+        <p class="day-date">2/28(일)</p>
+        <h3>작은집 · 피닉스 근교</h3>
+        <ul class="pts">
+          <li>선택: 데저트 보태니컬 가든(평지 포장길) 또는 스코츠데일 올드타운</li>
+          <li>캐년 여행 짐 정리 (큰 캐리어는 작은집에 두고 작은 가방만)</li>
+          <li>캐년 날씨 예보 확인</li>
+        </ul>
+        <div class="tags"><span class="tag home">작은집</span></div>
+        <p class="stay">숙소 <b>작은집</b></p>
       </div>
       <div class="day has-photo">
         <div class="day-body">
-          <p class="day-date">3/3(수)</p>
-          <h3>캐년 투어 1일차</h3>
-          <p>라스베이거스 호텔에서 가이드 차량으로 출발. 그랜드캐년, 어퍼 앤텔롭캐년, 홀스슈밴드, 레이크파웰을 둘러봅니다. 걷기 힘드시면 차나 근처에서 쉬셔도 돼요.</p>
-          <p class="warn">캐리어는 24인치 이하만 실을 수 있어요(최대 6개). 큰 캐리어는 라스베이거스 호텔에 맡깁니다.</p>
-          <div class="tags"><span class="tag">힐링투어 1박 2일 단독</span><span class="tag">식사·입장료·팁 포함</span></div>
-          <p class="stay">숙소 <b>캐납 또는 페이지 호텔 (2인 1실, 투어 포함)</b></p>
+          <p class="day-date">3/1(월) · 캐년 1일차</p>
+          <h3>피닉스 → 세도나 → 그랜드캐년</h3>
+          <ul class="pts">
+            <li>아침 승규 삼촌 밴으로 출발</li>
+            <li>세도나: 붉은 바위 마을, 점심</li>
+            <li>그랜드캐년 전망대 일몰</li>
+            <li>국립공원 외국인 연간 패스 $250 구입 (4명 해결)</li>
+            <li>걷기 힘들면 차나 전망대 근처에서 휴식</li>
+          </ul>
+          <div class="tags"><span class="tag">승규 삼촌 밴</span><span class="tag">날짜 조정 가능</span></div>
+          <p class="stay">숙소 <b>그랜드캐년 근처 호텔</b></p>
         </div>
         <figure class="day-photo"><img src="d6-grandcanyon.jpg" alt="겨울의 그랜드캐년 매더 포인트" width="720" height="540" loading="lazy"><figcaption>그랜드캐년</figcaption></figure>
       </div>
       <div class="day has-photo">
         <div class="day-body">
-          <p class="day-date">3/4(목)</p>
-          <h3>캐년 투어 2일차 → 라스베이거스</h3>
-          <p>브라이스캐년(일찍 나서면 일출), 자이언캐년을 보고 라스베이거스로. 저녁 8시쯤 도착합니다.</p>
-          <div class="tags"><span class="tag">힐링투어 1박 2일 단독</span></div>
-          <p class="stay">숙소 <b>라스베이거스 스트립 호텔 (1박)</b></p>
+          <p class="day-date">3/2(화) · 캐년 2일차</p>
+          <h3>그랜드캐년 → 페이지 · 어퍼 앤텔롭</h3>
+          <ul class="pts">
+            <li>오전 그랜드캐년 (일출은 선택)</li>
+            <li>페이지로 이동, 약 2시간 반</li>
+            <li>어퍼 앤텔롭: 3월 초 정오 시간대, 미리 예약 필요</li>
+            <li>입구까지 트럭 이동, 안은 평지 모랫길</li>
+          </ul>
+          <div class="tags"><span class="tag">승규 삼촌 밴</span><span class="tag">어퍼 앤텔롭 예약 필요</span></div>
+          <p class="stay">숙소 <b>페이지 호텔</b></p>
         </div>
         <figure class="day-photo"><img src="d7-antelope.jpg" alt="햇빛에 주황색으로 빛나는 어퍼 앤텔롭캐년의 물결 모양 바위벽" width="720" height="500" loading="lazy"><figcaption>어퍼 앤텔롭캐년</figcaption></figure>
       </div>
-      <div class="day has-photo">
-        <div class="day-body">
-          <p class="day-date">3/5(금)</p>
-          <h3>라스베이거스 → LA, 산타모니카 · 그리피스</h3>
-          <p>둘 중 하나로 LA까지 갑니다.</p>
-          <p><b>A. 한인택시</b> 아침 출발, 오후 1시쯤 LA 도착 → 산타모니카 바다 → 저녁 그리피스 천문대 야경</p>
-          <p><b>B. 조슈아트리·아울렛 샌딩 투어</b> 오전 8시 출발, 조슈아트리 구경과 아울렛 점심 후 오후 4시쯤 LA 도착 → 저녁 그리피스 천문대 야경</p>
-          <div class="tags"><span class="tag">한인택시 또는 샌딩 투어</span></div>
-          <p class="stay">숙소 <b>LA 한인타운 호텔 (1박)</b></p>
-        </div>
-        <figure class="day-photo"><img src="d1-griffith.jpg" alt="밤에 불이 켜진 그리피스 천문대" width="720" height="480" loading="lazy"><figcaption>그리피스 천문대</figcaption></figure>
+      <div class="day">
+        <p class="day-date">3/3(수) · 캐년 3일차</p>
+        <h3>홀스슈밴드 → 피닉스</h3>
+        <ul class="pts">
+          <li>오전 홀스슈밴드 (주차장에서 왕복 약 2km 완만한 길)</li>
+          <li>피닉스로 이동, 약 4시간 반</li>
+          <li>저녁 작은집에서 휴식, LA 짐 정리</li>
+        </ul>
+        <div class="tags"><span class="tag">승규 삼촌 밴</span></div>
+        <p class="stay">숙소 <b>작은집</b></p>
       </div>
       <div class="day has-photo">
         <div class="day-body">
-          <p class="day-date">3/6(토)</p>
-          <h3>LA → 요세미티</h3>
-          <p>새벽 6시 LA 호텔 출발(약 6시간 반). 터널뷰, 브라이들베일 폭포, 하프돔, 엘캐피탄, 요세미티 폭포를 차로 돌며 차에서 내려 바로 봅니다.</p>
-          <div class="tags"><span class="tag">요세미티 1박 2일 단독투어</span></div>
-          <p class="stay">숙소 <b>요세미티 근처 호텔 (1박)</b></p>
+          <p class="day-date">3/4(목)</p>
+          <h3>피닉스 → LA</h3>
+          <ul class="pts">
+            <li>오전 비행기, 1시간 반</li>
+            <li>LA 한인타운 호텔에 짐 맡김</li>
+            <li>오후 산타모니카 해변</li>
+            <li>오후 휴식 또는 저녁 그리피스 천문대 야경</li>
+            <li>LA 안 이동은 우버</li>
+          </ul>
+          <div class="tags"><span class="tag">국내선</span><span class="tag">우버</span></div>
+          <p class="stay">숙소 <b>LA 한인타운 호텔</b></p>
+        </div>
+        <figure class="day-photo"><img src="d1-griffith.jpg" alt="밤에 불이 켜진 그리피스 천문대" width="720" height="480" loading="lazy"><figcaption>그리피스 천문대</figcaption></figure>
+      </div>
+      <div class="day">
+        <p class="day-date">3/5(금) · 갈렙투어 1일차</p>
+        <h3>LA 시내 → 프레즈노</h3>
+        <ul class="pts">
+          <li>09:00 한인타운 호텔 픽업</li>
+          <li>할리우드 사인 · 명예의 거리</li>
+          <li>베벌리힐스 로데오 드라이브</li>
+          <li>게티 센터 (점심 각자 $10~20)</li>
+          <li>14:30 프레즈노로 이동, 약 4시간 반 (중간 휴게소)</li>
+          <li>저녁 포함, 호텔 체크인</li>
+        </ul>
+        <p class="warn">캐리어 불가, 1인 백팩 1개. 큰 짐은 LA 호텔 보관.</p>
+        <div class="tags"><span class="tag">LA + 요세미티 1박 2일 투어</span></div>
+        <p class="stay">숙소 <b>프레즈노 호텔 (2인 1실, 투어 포함)</b></p>
+      </div>
+      <div class="day has-photo">
+        <div class="day-body">
+          <p class="day-date">3/6(토) · 갈렙투어 2일차</p>
+          <h3>요세미티 → LA</h3>
+          <ul class="pts">
+            <li>07:00 호텔 출발, 요세미티까지 1시간 반</li>
+            <li>터널뷰 · 브라이들베일 폭포 · 엘캐피탄</li>
+            <li>요세미티 폭포 평지 산책길 · 스윙잉 브리지</li>
+            <li>피크닉 점심 (각자)</li>
+            <li>14:00 출발, 20:00쯤 LA 한인타운 도착</li>
+          </ul>
+          <p class="warn">3월 초 눈·도로 사정에 따라 일정 변경 가능.</p>
+          <div class="tags"><span class="tag">LA + 요세미티 1박 2일 투어</span></div>
+          <p class="stay">숙소 <b>LA 한인타운 호텔</b></p>
         </div>
         <figure class="day-photo"><img src="d10-yosemite.jpg" alt="터널뷰에서 본 요세미티 계곡, 왼쪽 엘캐피탄과 오른쪽 브라이들베일 폭포" width="720" height="470" loading="lazy"><figcaption>요세미티 터널뷰</figcaption></figure>
       </div>
       <div class="day">
-        <p class="day-date">3/7(일)</p>
-        <h3>초기 한인 이민 마을 → LA</h3>
-        <p>호텔 조식 후 리들리·다뉴바(초기 한인 이민자들이 살던 마을)를 들러 LA로 돌아옵니다.</p>
-        <p class="warn">3월 초 요세미티는 눈 때문에 도로 사정에 따라 일정이 바뀔 수 있어요.</p>
-        <div class="tags"><span class="tag">요세미티 1박 2일 단독투어</span></div>
-        <p class="stay">숙소 <b>LA 한인타운 호텔 (1박)</b></p>
-      </div>
-      <div class="day">
-        <p class="day-date">3/8(월) – 3/9(화) · 귀국</p>
+        <p class="day-date">3/7(일) – 3/8(월) · 귀국</p>
         <h3>LA → 인천 직항</h3>
-        <p>LA 오전 11시 출발(대한항공), 인천 3월 9일(화) 오후 5시 35분 도착. 아침 8시 반쯤 공항에 도착하도록 나섭니다.</p>
-        <div class="tags"><span class="tag">국제선 직항</span></div>
+        <ul class="pts">
+          <li>08:30까지 LA 공항 도착</li>
+          <li>KE018 LA 11:00 → 인천 3/8(월) 17:35</li>
+        </ul>
+        <div class="tags"><span class="tag">국제선 직항</span><span class="tag">구매 전</span></div>
       </div>
     </div>
   </div>
@@ -298,11 +356,10 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     <p class="label">숙소</p>
     <h2>어디서 자나</h2>
     <div class="stays">
-      <div class="stay-card"><div class="stay-top"><h3>피닉스 작은집</h3><span class="st ok">확정</span></div><p class="stay-meta">2/26 – 3/2 · 4박</p></div>
-      <div class="stay-card"><div class="stay-top"><h3>라스베이거스 스트립 호텔</h3><span class="st">예약 전</span></div><p class="stay-sub">벨라지오 또는 파리 라스베이거스 · 캐년 투어 동안 큰 캐리어 보관</p><p class="stay-meta">3/2 1박 + 3/4 1박 · 방 2개</p></div>
-      <div class="stay-card"><div class="stay-top"><h3>캐납 또는 페이지 호텔</h3><span class="st ok">투어 포함</span></div><p class="stay-sub">힐링투어가 잡아 줌</p><p class="stay-meta">3/3 · 1박 · 2인 1실 ×2</p></div>
-      <div class="stay-card"><div class="stay-top"><h3>LA 한인타운 호텔</h3><span class="st">예약 전</span></div><p class="stay-sub">예: 더 라인 호텔 · 요세미티 가는 날 큰 짐 보관</p><p class="stay-meta">3/5 1박 + 3/7 1박 · 방 2개 (퀸 침대 2개)</p></div>
-      <div class="stay-card"><div class="stay-top"><h3>요세미티 근처 호텔</h3><span class="st">문의 중</span></div><p class="stay-sub">투어사가 잡아 줌</p><p class="stay-meta">3/6 · 1박 · 방 2개 요청 (기본 4인 1실)</p></div>
+      <div class="stay-card"><div class="stay-top"><h3>피닉스 작은집</h3><span class="st ok">확정</span></div><p class="stay-meta">2/26 · 2/27 · 2/28 · 3/3 · 4박</p></div>
+      <div class="stay-card"><div class="stay-top"><h3>그랜드캐년 · 페이지 호텔</h3><span class="st">예약 전</span></div><p class="stay-sub">승규 삼촌과 같이 예약</p><p class="stay-meta">그랜드캐년 3/1 · 페이지 3/2 · 방 2개 (승규 삼촌 방 별도)</p></div>
+      <div class="stay-card"><div class="stay-top"><h3>LA 한인타운 호텔</h3><span class="st">예약 전</span></div><p class="stay-sub">예: 더 라인 호텔 · 요세미티 가는 날 큰 짐 보관</p><p class="stay-meta">3/4 1박 + 3/6 1박 · 방 2개 (퀸 침대 2개)</p></div>
+      <div class="stay-card"><div class="stay-top"><h3>프레즈노 호텔</h3><span class="st">투어 포함</span></div><p class="stay-sub">투어사가 잡아 줌 · 2~3성급 체인 호텔</p><p class="stay-meta">3/5 · 1박 · 2인 1실 ×2</p></div>
     </div>    <p class="fine">LA 한인타운은 투어 차량이 데리러 오기 편하고 한식당이 가깝습니다. 밤에는 걸어 다니지 말고 차로 이동해요.</p>
   </div>
 </section>
@@ -312,10 +369,10 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     <p class="label">미리 말씀드려요</p>
     <h2>앤텔롭캐년, 사진 속 빛기둥은 3월 중하순부터</h2>
     <div class="callout">
-      <p>우리가 가는 3월 3일엔 위에서 내려오는 빛기둥은 거의 못 봅니다. 대신 <strong>맑은 날 정오</strong>엔 붉은 벽이 햇빛에 빛나는 색감을 충분히 볼 수 있어요. 겨울엔 사람이 적어 여유롭게 봤다는 방문 후기도 있습니다.</p>
+      <p>우리가 가는 3월 초엔 위에서 내려오는 빛기둥은 거의 못 봅니다. 대신 <strong>맑은 날 정오</strong>엔 붉은 벽이 햇빛에 빛나는 색감을 충분히 볼 수 있어요. 겨울엔 사람이 적어 여유롭게 봤다는 방문 후기도 있습니다.</p>
       <ul>
+        <li>어퍼 앤텔롭은 나바호 공인 투어업체로만 들어갈 수 있어요. 날짜가 정해지면 바로 예약</li>
         <li>햇빛이 가장 강한 오전 11시~오후 1시 시간대로 예약</li>
-        <li>예보가 흐리면 출발 전에 투어사와 날짜·순서를 조정</li>
         <li>사다리가 많은 로어 대신 평지인 어퍼 앤텔롭</li>
         <li>입구까지는 트럭을 타고 들어가요. 조금 덜컹거립니다</li>
       </ul>
@@ -330,7 +387,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     <div class="prep">
       <div class="principle"><h3>여권</h3><p>만료일을 확인하고, 사진 찍어서 지형에게 보내 주세요. 항공권 이름은 여권 영문과 똑같아야 해요.</p></div>
       <div class="principle"><h3>미국 입국 허가 (ESTA)</h3><p>출발 3일 전까지 꼭. 공식 사이트에서만 신청하고, 대행 사이트는 웃돈을 받아요. 같이 해 드릴게요.</p></div>
-      <div class="principle"><h3>따뜻한 옷</h3><p>그랜드캐년 아침은 영하예요. 패딩·장갑·목도리. 낮의 LA·피닉스는 따뜻해서 겹쳐 입기 좋은 옷으로.</p></div>
+      <div class="principle"><h3>따뜻한 옷</h3><p>그랜드캐년 아침은 영하 7도 안팎, 요세미티도 0도 근처예요. 패딩·장갑·목도리. 피닉스·LA 낮은 20도 넘어서 겹쳐 입기 좋은 옷으로.</p></div>
       <div class="principle"><h3>편한 신발 · 상비약</h3><p>걷는 건 적지만 앤텔롭 바닥이 모래라 운동화로. 드시는 약은 넉넉히.</p></div>
     </div>
   </div>
@@ -343,18 +400,18 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     <p class="intro">항공권을 먼저 확정하고, 위에서부터 차례로 문의합니다. 문의 내용은 복사해서 바로 보낼 수 있게 써 두었어요.</p>
 
     <details class="all-vendors">
-      <summary>예약·문의 현황 펼치기 (업체 7곳)</summary>
+      <summary>예약·문의 현황 펼치기 (6곳)</summary>
       <div class="vendor-list">
     <div class="vendor">
       <div class="vendor-head">
         <div><p class="vendor-what">① 국제선</p><h3>대한항공</h3></div>
-        <span class="pill">1인 1,704,300원</span>
+        <span class="pill">구매 전</span>
       </div>
-      <p class="cost">예상 비용 · 1인 1,704,300원 (4명 6,817,200원, 조회 금액)</p>
-      <p class="where">가는 편 <span>2/26 KE011 인천 19:40 → LA 13:45 · KE7207 LA 17:49 → 피닉스 20:19</span><br>오는 편 <span>3/8 KE018 LA 11:00 → 인천 3/9 17:35</span></p>
+      <p class="cost">예상 비용 · 1인 1,704,300원 (4명 6,817,200원, 3/8 귀국 기준 조회 금액 · 3/7 귀국으로 다시 조회)</p>
+      <p class="where">가는 편 <span>2/26 KE011 인천 19:40 → LA 13:45 · KE7207 LA 17:49 → 피닉스 20:19</span><br>오는 편 <span>3/7 KE018 LA 11:00 → 인천 3/8 17:35</span></p>
       <details>
         <summary>결제 전에 확인할 것</summary>
-        <div class="ask">1. 성인 4명 총액 (1인 1,704,300원 × 4 = 6,817,200원)
+        <div class="ask">1. 3/7(일) KE018 귀국 기준 4명 총액
 2. 두 구간이 한 예약번호로 묶였는지 (환승을 놓쳐도 다음 편으로 바꿔 줌)
 3. LA 환승 4시간 4분: 입국심사, 짐 찾아 다시 부치기, 터미널 이동
 4. 어머님 휠체어 서비스 신청 (무료, 입국심사·터미널 이동이 빨라짐)
@@ -365,70 +422,53 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
 
     <div class="vendor">
       <div class="vendor-head">
-        <div><p class="vendor-what">② 피닉스 → 라스베이거스</p><h3>렌터카 2~3곳 비교</h3></div>
-        <span class="pill">비교 전</span>
+        <div><p class="vendor-what">② 캐년 여행 (승규 삼촌 밴)</p><h3>어퍼 앤텔롭 투어 · 캐년 호텔</h3></div>
+        <span class="pill">날짜 정하는 중</span>
       </div>
-      <p class="cost">예상 비용 · 1인 7만~14만 원 (4명 $200~400, 편도 반납·기름값 포함)</p>
+      <p class="cost">예상 비용 · 1인 약 35만~65만 원 (앤텔롭 투어 + 호텔 1~2박 + 밴·기름값 나눠 내기 + 국립공원 외국인 연간 패스 $250 ÷ 4명, 추정)</p>
+      <p class="where">외국인 국립공원 추가요금 1인 $100. 개인 차(승규 삼촌 밴)는 외국인 연간 패스($250) 한 장으로 4명 해결. 투어 차량은 2027년부터 패스 불가, 요세미티 투어는 1인 $100 별도.</p>
       <details>
-        <summary>예약할 때 넣을 조건</summary>
-        <div class="ask">- 대여: 3월 2일(화) 아침, 피닉스 (공항 지점이 편함)
-- 반납: 같은 날 라스베이거스 (공항 지점이 편함)
-- 차종: 미니밴 또는 대형 SUV (성인 4명 + 큰 캐리어 4개)
-- 보험: 풀커버
-- 비교할 것: 다른 도시 반납 요금(편도 요금)
-- 지형 준비물: 한국 면허증 + 국제운전면허증</div>
+        <summary>승규 삼촌과 정할 것</summary>
+        <div class="ask">1. 1박 2일 또는 2박 3일, 날짜 (2/27~3/3 중)
+2. 어퍼 앤텔롭 정오 시간대 투어 예약 (나바호 공인 업체, 5명)
+3. 호텔: 그랜드캐년 근처 + 페이지, 방 개수
+4. 밴 대여비·기름값 누가 낼지, 그랜드캐년 들어갈 때 외국인 연간 패스($250) 구입
+5. 날씨 나쁘면 날짜 바꾸기</div>
       </details>
     </div>
 
     <div class="vendor">
       <div class="vendor-head">
-        <div><p class="vendor-what">③ 캐년 단독투어 1박 2일 (3/3~3/4)</p><h3>힐링투어 (마이리얼트립)</h3></div>
-        <span class="pill">답변 받음 · 예약 전</span>
+        <div><p class="vendor-what">③ 피닉스 → LA (3/4)</p><h3>국내선 비행기</h3></div>
+        <span class="pill">조회 전</span>
       </div>
-      <p class="cost">예상 비용 · 1인 약 93만 원 (투어 803,168원 + 어퍼 앤텔롭 $30 + 연간 패스 $250 ÷ 4명)</p>
-      <p class="where">상품 <a href="https://experiences.myrealtrip.com/products/7454767" target="_blank" rel="noopener">[1박2일｜올 인클루시브｜라스베가스 출도착] 그랜드캐년 (5대캐년) 투어</a> · 4명 총액 3,212,672원(5% 할인가)</p>
+      <p class="cost">예상 비용 · 1인 약 15만~25만 원 (추정, 짐 요금 포함)</p>
       <details>
-        <summary>업체 답변 정리</summary>
-        <div class="ask">1. 4명 단독 진행. 1인 803,168원 × 4명 = 3,212,672원
-2. 어퍼 앤텔롭은 1인 $30 추가
-3. 그랜드캐년 일출은 새벽 1~2시 출발, 일몰은 라스베이거스 자정 도착이라 권장 안 함. 2일차 일찍 나서면 브라이스캐년 일출 가능
-4. LA 하차: 2일차 라스베이거스 저녁 8시 도착이라, 1박 후 다음 날 한인택시 권장 (편도 차당 $600 + 팁 $60)
-5. 캐리어는 24인치 이하 6개까지
-6. 외국인 입장료는 $250 연간 패스 1장으로 4명 해결
-7. 걷기 힘드시면 차나 근처에서 쉬셔도 됨
-8. 현지 추가 비용 없음 (식당 매너팁 1인 $1~2, 개인 음료·간식만)</div>
+        <summary>예약할 때 볼 것</summary>
+        <div class="ask">- 3월 4일(목) 오전 피닉스(PHX) → LA(LAX), 성인 4명
+- 큰 캐리어 4개 부치는 요금 (항공사마다 다름)
+- 오전 9~11시 출발이면 오후에 산타모니카 가기 좋음
+- 어머님 휠체어 서비스 신청</div>
       </details>
     </div>
 
     <div class="vendor">
       <div class="vendor-head">
-        <div><p class="vendor-what">④ 라스베이거스 → LA (3/5) · 둘 중 하나</p><h3>한인택시 또는 조슈아트리 샌딩 투어</h3></div>
-        <span class="pill">고르기 전</span>
-      </div>
-      <p class="cost">예상 비용 · 1인 약 23만 원 (A·B 비슷)</p>
-      <p class="where"><b>A. 한인택시</b> 편도 차당 $600 + 팁 $60 (힐링투어 안내 금액) · 원하는 시간 출발, 호텔 앞에서 호텔 앞까지, 오후 1시쯤 LA 도착<br><b>B. ACE 투어 조슈아트리 + 아울렛 샌딩</b> <a href="https://www.waug.com/ko/activities/147569" target="_blank" rel="noopener">상품 보기 (WAUG)</a> · 오전 8시 출발, 1인 약 18.9만 원~ + 팁 $20 + 조슈아트리 입장료 $10, 오후 4시쯤 LA 도착</p>
-      <details>
-        <summary>한인택시 견적 문의 보기</summary>
-        <div class="ask" id="ask-taxi">2027년 3월 5일(금) 아침 8시, 라스베이거스 스트립 호텔 → LA 한인타운 호텔 편도, 성인 4명 + 큰 캐리어 4개, 밴으로 견적 부탁드립니다.</div>
-        <div class="row-actions"><button class="copy" type="button" data-target="ask-taxi">문의 내용 복사</button><span class="copied" hidden>복사했어요</span></div>
-      </details>
-    </div>
-    <div class="vendor">
-      <div class="vendor-head">
-        <div><p class="vendor-what">⑤ 요세미티 1박 2일 (3/6~3/7)</p><h3>LA 희망투어</h3></div>
+        <div><p class="vendor-what">④ LA 시내 + 요세미티 1박 2일 (3/5~3/6)</p><h3>갈렙투어 (마이리얼트립)</h3></div>
         <span class="pill">문의 전</span>
       </div>
-      <p class="cost">예상 비용 · 1인 약 90만 원 (4명 약 $2,560: 투어 $2,400 + 팁 $160) · 방 추가금 미정</p>
-      <p class="where">상품 <a href="https://www.heemangtour.com/product/yosemite-2day/" target="_blank" rel="noopener">요세미티 국립공원 1박 2일</a> · 우리 팀만 단독, 4명 기준 1인 $600 (호텔·입장료·주차비 포함), 가이드 팁 1인 하루 $20 별도</p>
+      <p class="cost">예상 비용 · 1인 약 69만 원 (투어 619,549원~ + 팁 1인 $50) · 점심 2번은 각자 1회 $10~20</p>
+      <p class="where">상품 <a href="https://experiences.myrealtrip.com/products/6199114" target="_blank" rel="noopener">[1박 2일] LA일일투어 + 요세미티 힐링 투어</a> · 4명이면 출발 확정, 8인승 미니밴, 프레즈노 호텔 2인 1실·1일차 저녁 포함, 캐리어 불가(백팩만), LA 한인타운 픽업·드롭(공항 픽업 안 됨) · 30일 전까지 전액 환불<br>비교했던 안: 희망투어 요세미티 1박 2일 단독(1인 약 90만 원, 새벽 6시 출발)</p>
       <details>
         <summary>문의 내용 보기</summary>
-        <div class="ask" id="ask-yosemite">안녕하세요. 2027년 3월 6일(토)~7일(일) 요세미티 1박 2일 단독투어 문의드립니다. 성인 여성 4명이고, 어머니 한 분이 오래 걷기 어려우십니다.
+        <div class="ask" id="ask-yosemite">안녕하세요. 2027년 3월 5일(금)~6일(토) [LA일일투어 + 요세미티 1박 2일] 문의드립니다.
+성인 여성 4명이고, 어머니 한 분이 오래 걷기 어려우십니다.
 
-1. 3월 초에 운영되는지, 눈으로 체인이 필요하거나 도로가 막힐 때는 어떻게 되는지
-2. 방 2개(2인 1실 ×2)로 할 때 추가 비용
-3. 걷는 구간이 얼마나 되는지
-4. 큰 캐리어 4개를 실을 수 있는지 (LA 호텔에 맡길 수도 있습니다)
-5. 취소·환불 규정
+1. 3월 5일 출발 가능 여부와 4명 총액
+2. 외국인 국립공원 추가요금($100/인)이 포함인지, 현장 결제인지
+3. 요세미티에서 걷는 구간 길이, 힘드시면 차에서 쉴 수 있는지
+4. 눈이 와서 체인이 필요하거나 길이 막히면 일정이 어떻게 되는지
+5. 프레즈노 호텔 이름 (조식 포함 여부)
 
 감사합니다.</div>
         <div class="row-actions"><button class="copy" type="button" data-target="ask-yosemite">문의 내용 복사</button><span class="copied" hidden>복사했어요</span></div>
@@ -436,21 +476,20 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     </div>
     <div class="vendor">
       <div class="vendor-head">
-        <div><p class="vendor-what">⑥ 호텔</p><h3>라스베이거스 · LA 한인타운</h3></div>
+        <div><p class="vendor-what">⑤ 호텔</p><h3>LA 한인타운</h3></div>
         <span class="pill">예약 전</span>
       </div>
-      <p class="cost">예상 비용 · 1인 56만~102만 원 (4명 $1,600~2,900: 라스베이거스 2박 + LA 2박, 방 2개)</p>
+      <p class="cost">예상 비용 · 1인 28만~49만 원 (4명 $800~1,400: 2박, 방 2개)</p>
       <details>
         <summary>예약할 내용 보기</summary>
-        <div class="ask">- 라스베이거스 스트립 호텔: 3월 2일(화) 1박 + 3월 4일(목) 1박, 방 2개. 캐년 투어 하는 3월 3일엔 큰 캐리어 보관 부탁
-- LA 한인타운 호텔: 3월 5일(금) 1박 + 3월 7일(일) 1박, 방 2개 (퀸 침대 2개짜리). 요세미티 가는 3월 6일엔 큰 캐리어 보관 부탁
-- 캐년(3월 3일)·요세미티(3월 6일) 숙소는 투어사가 잡아 줌</div>
+        <div class="ask">- LA 한인타운 호텔: 3월 4일(목) 1박 + 3월 6일(토) 1박, 방 2개 (퀸 침대 2개짜리). 요세미티 가는 3월 5일엔 큰 캐리어 보관 부탁
+- 프레즈노(3월 5일) 숙소는 투어사가 잡아 줌</div>
       </details>
     </div>
 
     <div class="vendor">
       <div class="vendor-head">
-        <div><p class="vendor-what">⑦ 미국 입국 허가</p><h3>ESTA (네 명 각자)</h3></div>
+        <div><p class="vendor-what">⑥ 미국 입국 허가</p><h3>ESTA (네 명 각자)</h3></div>
         <span class="pill">신청 전</span>
       </div>
       <p class="cost">예상 비용 · 1인 약 6만 원 (1인 $40 안팎)</p>
@@ -470,18 +509,17 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
     <p class="label">예상 예산 · 견적 전 추정 포함</p>
     <h2>1인당 예상 예산</h2>
     <div class="budget-card">
-      <p class="budget-total">1인 약 490만~570만 원</p>
+      <p class="budget-total">1인 약 385만~465만 원 (A안)</p>
       <ul class="budget-list">
         <li>국제선 왕복 (대한항공) <b>170만 원</b></li>
-        <li>캐년 1박 2일 단독투어 (식사·입장료·팁 포함, 어퍼 앤텔롭·연간 패스 더함) <b>약 93만 원</b></li>
-        <li>요세미티 1박 2일 투어 + 팁 <b>약 90만 원</b></li>
-        <li>호텔 (라스베이거스 2박 · LA 2박) <b>56만~102만 원</b></li>
-        <li>식비 (작은집·캐년 투어 제외 5일) <b>35만~49만 원</b></li>
-        <li>라스베이거스 → LA (한인택시 또는 샌딩 투어) <b>약 23만 원</b></li>
+        <li>캐년 여행 (앤텔롭 투어 · 호텔 1~2박 · 밴·기름값 나눠 내기 · 국립공원 연간 패스) <b>35만~65만 원</b></li>
+        <li>피닉스 → LA 비행기 <b>15만~25만 원</b></li>
+        <li>LA 시내 + 요세미티 1박 2일 투어 + 팁 + 외국인 추가요금 $100 <b>약 83만 원</b></li>
+        <li>호텔 (LA 2박) <b>28만~49만 원</b></li>
+        <li>식비 (작은집 제외) <b>35만~49만 원</b></li>
         <li>LA 산타모니카 · 그리피스 (우버) <b>5만~10만 원</b></li>
-        <li>렌터카 (피닉스 → 라스베이거스) <b>7만~14만 원</b></li>
-        <li>ESTA · LA 공항 이동 <b>8만~10만 원</b></li>
-      </ul>      <p class="fine">국제선 말고는 견적 전 추정이에요(1달러 1,400원). 캐년 투어와 국제선은 업체가 알려 준 금액이고, 나머지는 추정이에요. 요세미티 투어의 방 2개 추가금은 아직 몰라서 빠져 있습니다.</p>
+        <li>ESTA · 공항 이동 <b>8만~10만 원</b></li>
+      </ul>      <p class="fine">국제선 말고는 견적 전 추정이에요(1달러 1,400원). 캐년 여행 비용은 승규 삼촌과 나눠 낼 방식이 정해지면 바뀝니다. 요세미티 투어 금액은 3월 날짜로 다시 확인해야 해요.</p>
     </div>
   </div>
 </section></main>
@@ -489,7 +527,7 @@ footer { padding-block: 40px 56px; color: var(--muted); font-size: 14px; }
 <footer>
   <div class="wrap">
     <p>업체 답이 오면 이 페이지를 고쳐서 같은 링크로 다시 알려 드릴게요. 궁금한 점은 단톡방에 남겨 주세요.</p>
-    <p class="credits">사진 출처: 위키미디어 커먼즈 (모두 크기를 줄여 사용) · 피닉스 DPPed, CC BY-SA 3.0 · 라스베이거스 스트립 Clément Bardot, CC BY-SA 3.0 · 어퍼 앤텔롭캐년 Tuxyso, CC BY-SA 3.0 · 그랜드캐년 Grand Canyon National Park, CC BY 2.0 · 그리피스 천문대 FairbanksMike, CC BY 2.0 · 요세미티 터널뷰 Diliff, CC BY-SA 3.0</p>
+    <p class="credits">사진 출처: 위키미디어 커먼즈 (모두 크기를 줄여 사용) · 피닉스 DPPed, CC BY-SA 3.0 · 어퍼 앤텔롭캐년 Tuxyso, CC BY-SA 3.0 · 그랜드캐년 Grand Canyon National Park, CC BY 2.0 · 그리피스 천문대 FairbanksMike, CC BY 2.0 · 요세미티 터널뷰 Diliff, CC BY-SA 3.0</p>
   </div>
 </footer>
 
@@ -511,6 +549,5 @@ document.querySelectorAll('button.copy').forEach(function (btn) {
   });
 });
 </script>
-
 </body>
 </html>
